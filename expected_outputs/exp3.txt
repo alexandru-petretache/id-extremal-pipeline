@@ -1,0 +1,2 @@
+c=4 (11,6): OPTIMUM (7, 4, 4, 4, 2, 2, 1, 1, 1, 1, 1) ID=193/28 (21 of 40 excluded above)
+c=5 (13,7): OPTIMUM (9, 4, 4, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1) ID=295/36 (50 of 98 excluded above)

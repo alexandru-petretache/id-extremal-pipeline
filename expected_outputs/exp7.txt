@@ -1,0 +1,5 @@
+(a) D_2 at alpha=5: degrees/cyclomatic/connectivity/alpha all verified (alpha=5, c=2)
+(b) c=4 optimum: degrees/cyclomatic/connectivity/alpha all verified (alpha=5, c=4)
+(c) c=5 optimum: degrees/cyclomatic/connectivity/alpha all verified (alpha=6, c=5)
+(d) c=7 optimum: degrees/cyclomatic/connectivity/alpha all verified (alpha=8, c=7)
+(e) c=8 optimum: degrees/cyclomatic/connectivity/alpha all verified (alpha=9, c=8)

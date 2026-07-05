@@ -1,0 +1,1 @@
+c=9 (20,10): 187 of 1541 leading multisets exhaustively excluded; optimum: None

@@ -1,0 +1,5 @@
+replication: 2 seeds x 1500 steps
+ D_2 (9,5): truth=5 unbiased=[5] guided=[5]
+ D_3 (11,5): truth=5 unbiased=[5] guided=[5]
+ D_4 (10,5): truth=6 unbiased=[6] guided=[6]
+ D_5 (12,6): truth=7 unbiased=[7] guided=[7]

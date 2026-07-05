@@ -1,0 +1,2 @@
+alpha decomposition: validated on 189 random leafy connected graphs
+factorized enumerator: 10/10 known verdicts reproduced

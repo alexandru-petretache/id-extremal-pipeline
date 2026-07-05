@@ -1,0 +1,2 @@
+trichotomy batteries: 48 (n,s,f) cases, 0 mismatches
+deficiency-2 checks (n=9 exact): 22 regime multisets, 0 violations

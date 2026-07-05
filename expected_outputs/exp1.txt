@@ -1,0 +1,4 @@
+D_2 (9,5): min-alpha=5 (target s=5; realizable at s: True); connected realizations=183
+D_3 (11,5): min-alpha=5 (target s=5; realizable at s: True); connected realizations=18978
+D_4 (10,5): min-alpha=6 (target s=5; realizable at s: False); connected realizations=160
+D_5 (12,6): min-alpha=7 (target s=6; realizable at s: False); connected realizations=1085

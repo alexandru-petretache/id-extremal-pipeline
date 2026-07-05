@@ -1,0 +1,64 @@
+--- c=4, (n,s)=(10,5): 31 deficiency-one multisets ---
+  excluded: (9, 5, 2, 2, 2, 2, 1, 1, 1, 1) ID=6.3111 min-alpha=8 realizations=1 branches=2
+  excluded: (8, 6, 2, 2, 2, 2, 1, 1, 1, 1) ID=6.2917 min-alpha=8 realizations=4 branches=2
+  excluded: (7, 7, 2, 2, 2, 2, 1, 1, 1, 1) ID=6.2857 min-alpha=8 realizations=6 branches=2
+  excluded: (9, 4, 3, 2, 2, 2, 1, 1, 1, 1) ID=6.1944 min-alpha=7 realizations=3 branches=3
+  excluded: (8, 5, 3, 2, 2, 2, 1, 1, 1, 1) ID=6.1583 min-alpha=7 realizations=19 branches=3
+  excluded: (7, 6, 3, 2, 2, 2, 1, 1, 1, 1) ID=6.1429 min-alpha=7 realizations=42 branches=3
+  excluded: (8, 4, 4, 2, 2, 2, 1, 1, 1, 1) ID=6.1250 min-alpha=7 realizations=30 branches=3
+  excluded: (9, 3, 3, 3, 2, 2, 1, 1, 1, 1) ID=6.1111 min-alpha=6 realizations=7 branches=4
+  excluded: (7, 5, 4, 2, 2, 2, 1, 1, 1, 1) ID=6.0929 min-alpha=7 realizations=99 branches=3
+  excluded: (6, 6, 4, 2, 2, 2, 1, 1, 1, 1) ID=6.0833 min-alpha=7 realizations=144 branches=3
+  excluded: (6, 5, 5, 2, 2, 2, 1, 1, 1, 1) ID=6.0667 min-alpha=7 realizations=213 branches=3
+  excluded: (8, 4, 3, 3, 2, 2, 1, 1, 1, 1) ID=6.0417 min-alpha=6 realizations=77 branches=4
+  excluded: (7, 5, 3, 3, 2, 2, 1, 1, 1, 1) ID=6.0095 min-alpha=6 realizations=257 branches=4
+  excluded: (6, 6, 3, 3, 2, 2, 1, 1, 1, 1) ID=6.0000 min-alpha=6 realizations=374 branches=4
+  excluded: (7, 4, 4, 3, 2, 2, 1, 1, 1, 1) ID=5.9762 min-alpha=6 realizations=441 branches=4
+  excluded: (8, 3, 3, 3, 3, 2, 1, 1, 1, 1) ID=5.9583 min-alpha=6 realizations=160 branches=5
+  excluded: (6, 5, 4, 3, 2, 2, 1, 1, 1, 1) ID=5.9500 min-alpha=6 realizations=971 branches=4
+  excluded: (5, 5, 5, 3, 2, 2, 1, 1, 1, 1) ID=5.9333 min-alpha=6 realizations=1470 branches=4
+OPTIMUM: (6, 4, 4, 4, 2, 2, 1, 1, 1, 1)  ID=71/12  (18 excluded above)
+--- c=5, (n,s)=(12,6): 75 deficiency-one multisets ---
+  excluded: (11, 6, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.7576 min-alpha=10 realizations=1 branches=2
+  excluded: (10, 7, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.7429 min-alpha=10 realizations=5 branches=2
+  excluded: (9, 8, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.7361 min-alpha=10 realizations=10 branches=2
+  excluded: (11, 5, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.6242 min-alpha=9 realizations=4 branches=3
+  excluded: (10, 6, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.6000 min-alpha=9 realizations=29 branches=3
+  excluded: (11, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5909 min-alpha=9 realizations=6 branches=3
+  excluded: (9, 7, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5873 min-alpha=9 realizations=80 branches=3
+  excluded: (8, 8, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5833 min-alpha=9 realizations=110 branches=3
+  excluded: (10, 5, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5500 min-alpha=9 realizations=62 branches=3
+  excluded: (9, 6, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5278 min-alpha=9 realizations=236 branches=3
+  excluded: (8, 7, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5179 min-alpha=9 realizations=440 branches=3
+  excluded: (9, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5111 min-alpha=9 realizations=332 branches=3
+  excluded: (11, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.5076 min-alpha=8 realizations=15 branches=4
+  excluded: (8, 6, 5, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4917 min-alpha=9 realizations=844 branches=3
+  excluded: (7, 7, 5, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4857 min-alpha=9 realizations=1140 branches=3
+  excluded: (7, 6, 6, 2, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4762 min-alpha=9 realizations=1551 branches=3
+  excluded: (10, 5, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4667 min-alpha=8 realizations=164 branches=4
+  excluded: (9, 6, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4444 min-alpha=8 realizations=630 branches=4
+  excluded: (8, 7, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4345 min-alpha=8 realizations=1175 branches=4
+  excluded: (10, 4, 4, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.4333 min-alpha=8 realizations=273 branches=4
+  excluded: (11, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.4242 min-alpha=8 realizations=31 branches=5
+  excluded: (9, 5, 4, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3944 min-alpha=8 realizations=1553 branches=4
+  excluded: (8, 6, 4, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3750 min-alpha=8 realizations=4025 branches=4
+  excluded: (7, 7, 4, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3690 min-alpha=8 realizations=5460 branches=4
+  excluded: (9, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3611 min-alpha=7 realizations=2691 branches=4
+  excluded: (8, 5, 5, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3583 min-alpha=8 realizations=5939 branches=4
+  excluded: (10, 4, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.3500 min-alpha=7 realizations=572 branches=5
+  excluded: (7, 6, 5, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3429 min-alpha=8 realizations=11184 branches=4
+  excluded: (6, 6, 6, 3, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3333 min-alpha=8 realizations=15525 branches=4
+  excluded: (8, 5, 4, 4, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3250 min-alpha=7 realizations=10433 branches=4
+  excluded: (9, 5, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.3111 min-alpha=7 realizations=3292 branches=5
+  excluded: (7, 6, 4, 4, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.3095 min-alpha=7 realizations=19731 branches=4
+  excluded: (7, 5, 5, 4, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.2929 min-alpha=7 realizations=29517 branches=4
+  excluded: (8, 6, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2917 min-alpha=7 realizations=8576 branches=5
+  excluded: (7, 7, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2857 min-alpha=7 realizations=11650 branches=5
+  excluded: (6, 6, 5, 4, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.2833 min-alpha=7 realizations=41160 branches=4
+  excluded: (9, 4, 4, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2778 min-alpha=7 realizations=5459 branches=5
+  excluded: (10, 3, 3, 3, 3, 3, 2, 1, 1, 1, 1, 1) ID=7.2667 min-alpha=7 realizations=1085 branches=6
+  excluded: (6, 5, 5, 5, 2, 2, 2, 1, 1, 1, 1, 1) ID=7.2667 min-alpha=7 realizations=61830 branches=4
+  excluded: (8, 5, 4, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2417 min-alpha=7 realizations=21007 branches=5
+  excluded: (7, 6, 4, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2262 min-alpha=7 realizations=39655 branches=5
+  excluded: (7, 5, 5, 3, 3, 2, 2, 1, 1, 1, 1, 1) ID=7.2095 min-alpha=7 realizations=58504 branches=5
+OPTIMUM: (8, 4, 4, 4, 3, 2, 2, 1, 1, 1, 1, 1)  ID=173/24  (42 excluded above)
